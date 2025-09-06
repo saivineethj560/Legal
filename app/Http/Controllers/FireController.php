@@ -234,7 +234,7 @@ class FireController extends Controller
     //----------------------------update-------------------------------------
     public function fireStoreUpdt(Request $request)
     {
-        // ✅ 1. Validate required fields
+
         $validated = $request->validate([
             'loc'     => 'required|string',
             'process' => 'required|string',
